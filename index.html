@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arear De Un Cuadrado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Area de un cuadrado</h1>
+    <form id="formulario">
+        <fieldset>
+            <legend>Calcular el área de un cuadrado</legend>
+            <label for="lado">Ingresa el lado del cuadrado:</label>
+            <input id="lado" name="lado" type="number" step="any" min="0" placeholder="Ej. 5">
+            <button type="button" id="btnCalcular">Calcular área</button>
+        </fieldset>
+    </form>
+    <div id="resultado" aria-live="polite" role="status"></div>
+    <script src="app.js" defer></script>
+</body>
+</html>
